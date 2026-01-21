@@ -1,0 +1,7 @@
+a=int(input("Enter the a="))
+num=bin(a)
+num1=oct(a)
+hexa=hex(a)
+print(num)
+print(num1)
+print(hexa)
